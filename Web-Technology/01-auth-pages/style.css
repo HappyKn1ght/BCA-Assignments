@@ -1,0 +1,157 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  padding: 24px;
+  background-color: #eef2f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  padding: 30px;
+  border-radius: 20px;
+  gap: 14px;
+  width: 100%;
+  max-width: 420px;
+  background-color: #ffffff;
+}
+
+h2 {
+  text-align: center;
+  color: #0284c7;
+}
+
+fieldset {
+  border: none;
+}
+
+legend {
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #0f172a;
+}
+
+/* Standard stacked labels */
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  font-size: 14px;
+  color: #1e293b;
+}
+
+/* Inline labels for radio buttons and checkboxes */
+input[type="radio"] + label,
+input[type="checkbox"] + label {
+  display: inline-block;
+  margin-right: 12px;
+  margin-bottom: 0;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+/* Space between Create Password and Confirm Password inside the same div */
+input[type="password"] + label {
+  margin-top: 14px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="password"],
+select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 14px;
+  background-color: #ffffff;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus,
+input[type="date"]:focus,
+input[type="password"]:focus,
+select:focus {
+  outline: none;
+  border-color: #0284c7;
+  box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.15);
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  margin-right: 6px;
+  cursor: pointer;
+}
+
+/* Buttons */
+button[type="submit"],
+button[type="reset"] {
+  width: 100%;
+  padding: 11px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  transition: background-color 0.2s ease;
+}
+
+button[type="submit"] {
+  background: #0284c7;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+button[type="submit"]:hover {
+  background-color: #0369a1;
+}
+
+button[type="reset"] {
+  background: #cbd5e1;
+  color: #1e293b;
+}
+
+button[type="reset"]:hover {
+  background-color: #94a3b8;
+}
+
+/* Footer text & Sign In button-style link */
+form p {
+  text-align: center;
+  font-size: 14px;
+  color: #475569;
+  margin-top: 4px;
+}
+
+form div:last-child a {
+  display: block;
+  width: 100%;
+  text-align: center;
+  padding: 10px;
+  border: 1px solid #0284c7;
+  border-radius: 8px;
+  color: #0284c7;
+  font-weight: 600;
+  font-size: 14px;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+form div:last-child a:hover {
+  background-color: #0284c7;
+  color: #ffffff;
+}

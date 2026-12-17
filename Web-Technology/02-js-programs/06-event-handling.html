@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Event Handling</title>
+  </head>
+  <body>
+    <p>Count: <span id="count-display">0</span></p>
+    <button id="inc-btn">Increase</button>
+    <button id="dec-btn">Decrease</button>
+    <button id="reset-btn">Reset</button>
+
+    <div
+      id="hover-box"
+      style="
+        margin-bottom: 10px;
+        margin-top: 10px;
+        width: 220px;
+        height: 100px;
+        background-color: #e2e8f0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 8px;
+        cursor: pointer;
+      "
+    >
+      Hover over me!
+    </div>
+
+    <input type="text" id="text-input" placeholder="Type something..." />
+    <p>Characters: <span id="char-count">0</span></p>
+
+    <script>
+      const countDisplay = document.getElementById("count-display");
+      const incBtn = document.getElementById("inc-btn");
+      let count = 0;
+      incBtn.addEventListener("click", () => {
+        count += 1;
+        countDisplay.textContent = count;
+      });
+      const decBtn = document.getElementById("dec-btn");
+      decBtn.addEventListener("click", () => {
+        if (count <= 0) {
+          alert("Cannot go below 0");
+          return;
+        }
+        count -= 1;
+        countDisplay.textContent = count;
+      });
+      const resetBtn = document.getElementById("reset-btn");
+      resetBtn.addEventListener("click", () => {
+        count = 0;
+        countDisplay.textContent = count;
+      });
+
+      const charCount = document.getElementById("char-count");
+      const textInput = document.getElementById("text-input");
+      textInput.addEventListener("input", () => {
+        charCount.textContent = textInput.value.length;
+      });
+
+      const hoverBox = document.getElementById("hover-box");
+      hoverBox.addEventListener("mouseover", () => {
+        hoverBox.style.backgroundColor = "#3b82f6";
+        hoverBox.style.color = "#ffffff";
+        hoverBox.textContent = "You're hovering over me";
+      });
+
+      hoverBox.addEventListener("mouseout", () => {
+        hoverBox.style.backgroundColor = "#e2e8f0";
+        hoverBox.style.color = "#000000";
+        hoverBox.textContent = "Hover over me";
+      });
+    </script>
+  </body>
+</html>

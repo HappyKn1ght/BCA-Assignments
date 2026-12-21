@@ -12,11 +12,11 @@ Programming assignments and practice codes from my BCA program.
 
 ## 🌐 Web Technology — Live Demos
 
-| Practical                | Source Code                                         | Live Output                    |
-| :----------------------- | :-------------------------------------------------- | :----------------------------- |
-| **Sign Up Page**         | `Web-Technology/01-auth-pages/sign-up.html`         | [View Live](https://github.io) |
-| **Sign In Page**         | `Web-Technology/01-auth-pages/sign-in.html`         | [View Live](https://github.io) |
-| **Forgot Password Page** | `Web-Technology/01-auth-pages/forgot-password.html` | [View Live](https://github.io) |
+| Practical                | Source Code                                         | Live Output                                                                                                  |
+| :----------------------- | :-------------------------------------------------- | :----------------------------------------------------------------------------------------------------------- |
+| **Sign Up Page**         | `Web-Technology/01-auth-pages/sign-up.html`         | [View Live](https://happykn1ght.github.io/BCA-Assignments/Web-Technology/01-auth-pages/sign-up.html)         |
+| **Sign In Page**         | `Web-Technology/01-auth-pages/sign-in.html`         | [View Live](https://happykn1ght.github.io/BCA-Assignments/Web-Technology/01-auth-pages/sign-in.html)         |
+| **Forgot Password Page** | `Web-Technology/01-auth-pages/forgot-password.html` | [View Live](https://happykn1ght.github.io/BCA-Assignments/Web-Technology/01-auth-pages/forgot-password.html) |
 
 ## ▶ Run
 
